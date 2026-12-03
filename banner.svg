@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300">
+  <style>
+    .bg { fill: #000000; stroke: #262626; stroke-width: 1.5; }
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', 'Courier New', monospace; font-size: 13px; fill: #E5E5E5; }
+    .dim { fill: #737373; }
+    .white { fill: #FFFFFF; font-weight: 700; }
+    .title { font-family: 'JetBrains Mono', 'Fira Code', monospace; font-size: 30px; font-weight: 700; fill: #FFFFFF; letter-spacing: 4px; }
+    .sub { font-family: 'JetBrains Mono', 'Fira Code', monospace; font-size: 12px; fill: #A3A3A3; letter-spacing: 1.5px; }
+
+    /* Wireframe logo line-drawing animation */
+    .draw-hex {
+      fill: none;
+      stroke: #FFFFFF;
+      stroke-width: 2;
+      stroke-dasharray: 520;
+      stroke-dashoffset: 520;
+      animation: drawStroke 1.4s ease-out forwards;
+    }
+    .draw-inner {
+      fill: none;
+      stroke: #525252;
+      stroke-width: 1.2;
+      stroke-dasharray: 400;
+      stroke-dashoffset: 400;
+      animation: drawStroke 1.4s ease-out 0.3s forwards;
+    }
+    .draw-logo {
+      fill: none;
+      stroke: #FFFFFF;
+      stroke-width: 3;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      stroke-dasharray: 300;
+      stroke-dashoffset: 300;
+      animation: drawStroke 1.2s ease-out 0.6s forwards;
+    }
+    .node {
+      fill: #FFFFFF;
+      opacity: 0;
+      animation: fadeIn 0.4s ease-out 1.2s forwards, pulse 2.4s ease-in-out 1.6s infinite;
+    }
+
+    /* Smooth, reliable line-by-line text reveal */
+    .l { opacity: 0; animation: fadeIn 0.35s ease-out forwards; }
+    .l1 { animation-delay: 0.2s; }
+    .l2 { animation-delay: 0.4s; }
+    .l3 { animation-delay: 0.6s; }
+    .l4 { animation-delay: 0.8s; }
+    .l5 { animation-delay: 1.0s; }
+    .l6 { animation-delay: 1.2s; }
+    .l7 { animation-delay: 1.4s; }
+    .l8 { animation-delay: 1.6s; }
+
+    .cursor { animation: blink 0.9s infinite; }
+
+    @keyframes drawStroke {
+      to { stroke-dashoffset: 0; }
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to   { opacity: 1; }
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50%      { opacity: 0.35; }
+    }
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+  </style>
+
+  
+  <rect x="1" y="1" width="898" height="298" rx="10" class="bg" />
+
+  
+  <circle cx="22" cy="19" r="4.5" fill="#FFFFFF" />
+  <circle cx="38" cy="19" r="4.5" fill="#737373" />
+  <circle cx="54" cy="19" r="4.5" fill="#333333" />
+  <text x="74" y="23" class="mono dim">akshay@kernel:~# ./init_profile --monochrome --live</text>
+  <line x1="1" y1="36" x2="899" y2="36" stroke="#262626" stroke-width="1" />
+
+  
+  <g transform="translate(155, 162)">
+    
+    <polygon points="0,-82 71,-41 71,41 0,82 -71,41 -71,-41" class="draw-hex" />
+    
+    <polygon points="0,-58 50,-29 50,29 0,58 -50,29 -50,-29" class="draw-inner" />
+    <line x1="0" y1="-82" x2="0" y2="-58" class="draw-inner" />
+    <line x1="71" y1="-41" x2="50" y2="-29" class="draw-inner" />
+    <line x1="71" y1="41" x2="50" y2="29" class="draw-inner" />
+    <line x1="0" y1="82" x2="0" y2="58" class="draw-inner" />
+    <line x1="-71" y1="41" x2="-50" y2="29" class="draw-inner" />
+    <line x1="-71" y1="-41" x2="-50" y2="-29" class="draw-inner" />
+
+    
+    <path d="M -30,22 L -14,-22 L 2,22 M -25,8 L -3,8" class="draw-logo" />
+    <path d="M 10,22 L 10,-22 L 26,-22 C 35,-22 35,-2 26,-2 L 10,-2" class="draw-logo" />
+
+    
+    <circle cx="0" cy="-82" r="3" class="node" />
+    <circle cx="71" cy="-41" r="3" class="node" />
+    <circle cx="71" cy="41" r="3" class="node" />
+    <circle cx="0" cy="82" r="3" class="node" />
+    <circle cx="-71" cy="41" r="3" class="node" />
+    <circle cx="-71" cy="-41" r="3" class="node" />
+  </g>
+
+  
+  <text x="155" y="274" text-anchor="middle" class="mono dim l l7">01000001 01010000 // v2.6</text>
+
+  
+  <line x1="305" y1="52" x2="305" y2="278" stroke="#262626" stroke-width="1" stroke-dasharray="4 4" />
+
+  
+  <text x="335" y="80" class="title l l1">AKSHAY P</text>
+  <text x="335" y="102" class="sub l l2">FULL STACK &amp; AI ENGINEER  //  KOCHI, INDIA</text>
+
+  <text x="335" y="134" class="mono l l3"><tspan class="dim">[01]</tspan> <tspan class="white">Current:</tspan> Freelance Full Stack &amp; AI Dev (UK &amp; UAE Clients)</text>
+  <text x="335" y="156" class="mono l l4"><tspan class="dim">[02]</tspan> <tspan class="white">Past:</tspan> Full Stack @ Samosa Interactive • Co-Founder @ Korvet</text>
+  <text x="335" y="178" class="mono l l5"><tspan class="dim">[03]</tspan> <tspan class="white">Scale:</tspan> 100+ Software • 10+ Hardware • 120+ LeetCode</text>
+  <text x="335" y="200" class="mono l l6"><tspan class="dim">[04]</tspan> <tspan class="white">Focus:</tspan> AI Automations • Logistics • Dashboards • Game Web</text>
+  <text x="335" y="222" class="mono l l7"><tspan class="dim">[05]</tspan> <tspan class="white">Edu:</tspan> B.Tech CSE @ Toc H Institute (2023–2027)</text>
+
+  
+  <text x="335" y="264" class="mono white l l8">&gt;_ 01000010 01010101 01001001 01001100 01000100 <tspan class="dim">// READY</tspan> <tspan class="cursor">█</tspan></text>
+</svg>
