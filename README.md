@@ -110,12 +110,6 @@ CURRENT MODE      [  AI + SCALE  ]
 
 <details open>
   <summary><b>▸ [01] FactoryScan — AI Fraud & Document Authenticity Platform</b> <code>React • FastAPI • AI/ML</code></summary>
-  <br/>
-  Real-time AI detection pipeline identifying manipulated images and document tampering with automated trust scoring.
-  <br/>
-  ↳ <a href="https://factory-scan-snowy.vercel.app"><b>Launch Live Deployment ↗</b></a>
-</details>
-
 <details>
   <summary><b>▸ [02] SkillAura — AI Career Intelligence & ATS Engine</b> <code>Next.js • FastAPI • Supabase • LLM</code></summary>
   <br/>
