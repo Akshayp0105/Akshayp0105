@@ -1,11 +1,6 @@
-<!-- ANIMATED MONOCHROME DOT-MATRIX & GLITCH HEADER -->
+<!-- CUSTOM LINE-BY-LINE ANIMATED MONOCHROME SVG BANNER -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=000000&height=160&section=header&text=AKSHAY%20P&fontSize=56&fontColor=FFFFFF&animation=twinkling&fontAlignY=42&desc=%E2%A3%BF%E2%A3%B7%E2%A3%AF%E2%A3%9F%E2%A2%BF%E2%A1%BF%20%20FULL%20STACK%20%26%20AI%20ENGINEER%20%20%E2%A1%BF%E2%A2%BF%E2%A3%9F%E2%A3%AF%E2%A3%B7%E2%A3%BF&descAlignY=74&descSize=14" width="100%" alt="Akshay P Header" />
-</p>
-
-<!-- ANIMATED BINARY / DOT-WAVE TICKER -->
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=2400&pause=800&color=FFFFFF&background=000000&center=true&vCenter=true&width=880&height=38&lines=%E2%A0%8B+01000001+01001001+%E2%80%A2+FREELANCE+FULL+STACK+%26+AI+DEV+(UK+%26+UAE+CLIENTS);%E2%A0%99+100%2B+SOFTWARE+BUILDS+%E2%80%A2+10%2B+HARDWARE+SYSTEMS+%E2%80%A2+120%2B+LEETCODE;%E2%A0%B9+LOGISTICS+%E2%80%A2+GAME+WEBSITES+%E2%80%A2+ANALYTICS+DASHBOARDS+%E2%80%A2+AI+AUTOMATIONS;%E2%A0%B8+01000010+01010101+01001001+01001100+01000100+%E2%86%92+SHIPPING+SCALABLE+SYSTEMS" alt="Animated Status" />
+  <img src="./banner.svg" width="100%" alt="Akshay P Terminal Banner" />
 </p>
 
 <!-- MONOCHROME NAVIGATION BAR -->
@@ -57,7 +52,7 @@ CURRENT MODE      [  AI + SCALE  ]
 
 ---
 
-<!-- GIT-LOG STYLE EXPERIENCE TIMELINE (NO STANDARD TABLE) -->
+<!-- GIT-LOG STYLE EXPERIENCE TIMELINE -->
 ### <code>◉ COMMIT_HISTORY // EXPERIENCE & LEADERSHIP</code>
 
 <pre>
@@ -79,7 +74,7 @@ CURRENT MODE      [  AI + SCALE  ]
 
 ---
 
-<!-- MONOCHROME TECH STACK WITH ANIMATED HEADER -->
+<!-- MONOCHROME TECH STACK WITH ANIMATED TICKER -->
 ### <code>◉ ARSENAL // TECH STACK</code>
 
 <p align="center">
@@ -145,26 +140,21 @@ CURRENT MODE      [  AI + SCALE  ]
 
 ---
 
-<!-- FIXED ANALYTICS: STARS, PRS, REVIEWS, GRADE, STREAK & CONTRIBUTION GRAPH -->
+<!-- 100% MONOCHROME ANALYTICS (ZERO GREEN) -->
 ### <code>◉ ANALYTICS // LIVE GITHUB TELEMETRY</code>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Akshayp0105&theme=github_dark" width="100%" alt="Contribution Graph & Summary" />
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=Akshayp0105&show_icons=true&include_all_commits=true&count_private=true&bg_color=000000&border_color=30363D&title_color=FFFFFF&icon_color=FFFFFF&text_color=C9D1D9&ring_color=FFFFFF" height="175" alt="GitHub Stats (Stars, Commits, PRs, Issues, Grade)" />
+  <img src="https://streak-stats.demolab.com?user=Akshayp0105&background=000000&border=30363D&stroke=30363D&ring=FFFFFF&fire=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=C9D1D9&sideLabels=C9D1D9&dates=8B949E" height="175" alt="GitHub Streak" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=Akshayp0105&show_icons=true&include_all_commits=true&count_private=true&bg_color=000000&border_color=30363D&title_color=FFFFFF&icon_color=FFFFFF&text_color=C9D1D9&ring_color=FFFFFF" height="170" alt="GitHub Stats (Stars, PRs, Commits, Grade)" />
-  <img src="https://streak-stats.demolab.com?user=Akshayp0105&background=000000&border=30363D&stroke=30363D&ring=FFFFFF&fire=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=C9D1D9&sideLabels=C9D1D9&dates=8B949E" height="170" alt="GitHub Streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Akshayp0105&theme=github_dark" height="170" alt="Top Languages" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Akshayp0105&theme=github_dark" height="170" alt="PRs, Stars & Commits Summary" />
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Akshayp0105&layout=compact&bg_color=000000&border_color=30363D&title_color=FFFFFF&text_color=C9D1D9" height="165" alt="Top Languages" />
 </p>
 
 ---
 
-<!-- MONOCHROME DOT-MATRIX FOOTER -->
+<!-- MONOCHROME TERMINAL FOOTER -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=000000&height=65&section=footer&text=EOF%20%2F%2F%2001001100%2001000101%2001010100%2001010011%2000100000%2001000010%2001010101%2001001001%2001001100%2001000100&fontSize=13&fontColor=8B949E&animation=fadeIn" width="100%" alt="Footer" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=13&duration=3200&pause=1000&color=737373&background=00000000&center=true&vCenter=true&width=900&height=35&lines=EOF+%2F%2F+01001100+01000101+01010100+01010011+%E2%80%A2+01000010+01010101+01001001+01001100+01000100;READY+FOR+AI+AUTOMATIONS+%E2%80%A2+SCALABLE+SYSTEMS+%E2%80%A2+GLOBAL+COLLABORATIONS" alt="Footer" />
 </p>
