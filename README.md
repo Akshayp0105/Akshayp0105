@@ -144,7 +144,7 @@ CURRENT MODE      [  AI + SCALE  ]
 
 <p align="center">
   <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Akshayp0105&layout=compact&bg_color=000000&border_color=30363D&title_color=FFFFFF&text_color=C9D1D9" height="165" alt="Top Languages" />
-</p>
+</p> 
 
 ---
 
