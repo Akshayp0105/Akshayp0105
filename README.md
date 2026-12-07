@@ -95,11 +95,11 @@ CURRENT MODE      [  AI + SCALE  ]
 <p align="center">
   <img src="https://img.shields.io/badge/Supabase-FFFFFF?style=for-the-badge&logo=supabase&logoColor=000000" />
   <img src="https://img.shields.io/badge/PostgreSQL-000000?style=for-the-badge&logo=postgresql&logoColor=FFFFFF" />
-  <img src="https://img.shields.io/badge/MongoDB-FFFFFF?style=for-the-badge&logo=mongodb&logoColor=000000" />
+  <img src="https://img.shields.io/badge/MongoDB-FFFFFF?style=for-the-badge&logo=mongodb&logoColor=FFFFFF" />
   <img src="https://img.shields.io/badge/Firebase-000000?style=for-the-badge&logo=firebase&logoColor=FFFFFF" />
-  <img src="https://img.shields.io/badge/Docker-FFFFFF?style=for-the-badge&logo=docker&logoColor=000000" />
+  <img src="https://img.shields.io/badge/Docker-FFFFFF?style=for-the-badge&logo=docker&logoColor=FFFFFF" />
   <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=FFFFFF" />
-  <img src="https://img.shields.io/badge/Git-FFFFFF?style=for-the-badge&logo=git&logoColor=000000" />
+  <img src="https://img.shields.io/badge/Git-FFFFFF?style=for-the-badge&logo=git&logoColor=FFFFFF" />
   <img src="https://img.shields.io/badge/Linux-000000?style=for-the-badge&logo=linux&logoColor=FFFFFF" />
 </p>
 
@@ -110,6 +110,8 @@ CURRENT MODE      [  AI + SCALE  ]
 
 <details open>
   <summary><b>▸ [01] FactoryScan — AI Fraud & Document Authenticity Platform</b> <code>React • FastAPI • AI/ML</code></summary>
+</details>
+
 <details>
   <summary><b>▸ [02] SkillAura — AI Career Intelligence & ATS Engine</b> <code>Next.js • FastAPI • Supabase • LLM</code></summary>
   <br/>
@@ -138,13 +140,13 @@ CURRENT MODE      [  AI + SCALE  ]
 ### <code>◉ ANALYTICS // LIVE GITHUB TELEMETRY</code>
 
 <p align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=Akshayp0105&show_icons=true&include_all_commits=true&count_private=true&bg_color=000000&border_color=30363D&title_color=FFFFFF&icon_color=FFFFFF&text_color=C9D1D9&ring_color=FFFFFF" height="175" alt="GitHub Stats (Stars, Commits, PRs, Issues, Grade)" />
+  <img src="https://github-readme-stats-qbc6.vercel.app/api?username=Akshayp0105&show_icons=true&include_all_commits=true&count_private=true&bg_color=000000&border_color=30363D&title_color=FFFFFF&icon_color=FFFFFF&text_color=C9D1D9&ring_color=FFFFFF" height="175" alt="GitHub Stats (Stars, Commits, PRs, Issues, Grade)" />
   <img src="https://streak-stats.demolab.com?user=Akshayp0105&background=000000&border=30363D&stroke=30363D&ring=FFFFFF&fire=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=C9D1D9&sideLabels=C9D1D9&dates=8B949E" height="175" alt="GitHub Streak" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Akshayp0105&layout=compact&bg_color=000000&border_color=30363D&title_color=FFFFFF&text_color=C9D1D9" height="165" alt="Top Languages" />
-</p> 
+  <img src="https://github-readme-stats-qbc6.vercel.app/api/top-langs/?username=Akshayp0105&layout=compact&bg_color=000000&border_color=30363D&title_color=FFFFFF&text_color=C9D1D9" height="165" alt="Top Languages" />
+</p>
 
 ---
 
